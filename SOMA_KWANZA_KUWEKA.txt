@@ -1,0 +1,24 @@
+GLM - TOLEO KAMILI (v8)  — JINSI YA KUWEKA KWA GITHUB (kwa simu)
+
+1) Fungua zip hii, utaona faili zote.
+2) GitHub > repo ya GLM > Add file > Upload files > weka faili ZOTE (index.html, sw.js, glm-cloud.js, glm-config.js, manifest, icons n.k.) > Commit changes.
+3) Subiri dakika 1-2. Fungua link ya app, refresh mara mbili. Kama bado ni ya zamani, futa data ya tovuti (Chrome > Site settings > Clear) au ondoa na uweke app upya.
+4) Supabase > SQL Editor: kama bado hujaendesha, endesha faili "supabase_ruhusa_sasisho.sql" (mara moja).
+5) Supabase > Authentication > URL Configuration: weka Site URL na Redirect URL = link ya GitHub Pages (kwa "Nimesahau password").
+
+VILIVYO NDANI:
+- Splash, login mpya, picha ya login (Admin anabadilisha), Admin bila PIN + Dashibodi
+- Risiti PNG (WhatsApp / SMS fupi / print), maelezo ya duka
+- Mikopo: tarehe ya kulipa, mdhamini, kengele, alarm ya Admin, ICS ya kalenda, kikomo cha malipo ya awali
+- Duka (matengenezo): kadi 7, malipo ya sehemu, picha inafutwa siku 1 baada ya kuchukuliwa
+- Banner 8 za kisasa (sek 10 ya kwanza, 5 zinazofuata) + matangazo yako (picha/video)
+- Vitrini ya bidhaa (Admin > Vitrini) na kitufe cha WhatsApp
+- Ruhusa za kila mfanyakazi (Admin > Wafanyakazi > 🔐 Ruhusa)
+- Password mpya ya mfanyakazi inatumwa WhatsApp ya Admin (🔑) - haionyeshwi
+- Funga siku, Funga mwezi + Backup, Toka vifaa vyote, Nimesahau password
+- Muhtasari mahiri wa leo (hasara, madeni, kuagiza, tofauti za pesa) + kutuma WhatsApp
+- Hali ya simu: Mpya / Iliyotumika; onyo la IMEI inayojirudia
+- Kichujio cha historia (tafuta, mtumiaji, tarehe)
+- Lugha SW/EN (maneno makuu)
+
+HAIJAJENGWA (kwa makubaliano / baadaye): ukurasa wa mteja, M-Pesa API, push notification, AI, matawi mengi, dark mode.

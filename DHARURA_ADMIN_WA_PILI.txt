@@ -1,0 +1,23 @@
+DHARURA: ADMIN WA PILI / KUREJESHA UFIKIAJI (kwa Admin tu, usimpe mtu yeyote)
+
+A) ADMIN WA PILI (fanya SASA, kabla ya dharura)
+1. Supabase > Authentication > Users > Add user > weka email yako ya pili + password ndefu > ondoa tiki ya "confirm" ikiwepo > Create.
+2. Supabase > SQL Editor > endesha (badilisha EMAIL_YA_PILI):
+
+  insert into public.glm_profiles (user_id, name, username, email, role, active)
+  select id, 'Admin wa Pili', 'admin2', email, 'admin', true
+  from auth.users where email = 'EMAIL_YA_PILI@gmail.com'
+  on conflict (user_id) do update set role='admin', active=true;
+
+3. Ingia kwenye app kwa email hiyo ya pili ukijaribu. Hifadhi password kwenye daftari salama (si WhatsApp).
+
+B) UMESAHAU PASSWORD YA ADMIN
+- Kwenye login bonyeza "Nimesahau password" > email > link > password mpya.
+- Kama email haifiki: Supabase > Authentication > Users > chagua user > Send password recovery, au "Reset password".
+
+C) SIMU YA ADMIN IMEIBIWA
+- Kwenye kifaa kingine ingia > Admin > Kufunga & Backup > "Toka kwenye vifaa vyote" na ubadili password.
+- Kama huwezi kuingia: Supabase > Authentication > Users > ban/delete session ya user huyo, au badili password hapo.
+
+D) KUFUNGA AKAUNTI YA MFANYAKAZI ALIYEACHA KAZI (haraka)
+  update public.glm_profiles set active=false where username='JINA_LA_KUINGIA';

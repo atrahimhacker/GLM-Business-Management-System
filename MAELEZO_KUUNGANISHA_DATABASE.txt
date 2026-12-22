@@ -1,0 +1,39 @@
+GLM - MWONGOZO WA KUUNGANISHA DATABASE (Supabase) - Dakika 10
+
+KWA NINI? Ili kila muuzaji aingie kwa simu yake, mauzo yote yaende kwenye database moja,
+na wewe (Admin) uyaone yote kwenye simu yako, popote ulipo.
+
+HATUA
+1. Fungua supabase.com, tengeneza akaunti na "New project". Chagua jina, password ya database
+   na region iliyo karibu (mfano Frankfurt/London). Subiri dakika 1-2.
+2. Menyu ya kushoto: SQL Editor > New query. Fungua faili  supabase_setup.sql  , nakili yote,
+   ibandike, bonyeza RUN. Inapaswa kusema "Success".
+3. Menyu: Authentication > Providers > Email. ZIMA "Confirm email" (muhimu!). Hifadhi.
+4. Menyu: Project Settings > API. Nakili:
+      Project URL         -> weka kwenye glm-config.js sehemu ya url
+      anon public key     -> weka kwenye glm-config.js sehemu ya anonKey
+   (Usitumie "service_role" kamwe.)
+5. Pakia faili zote kwenye GitHub (badilisha za zamani). Fungua app yako.
+6. Kwenye ukurasa wa kuingia bonyeza "Sign Up / Register": hii inafungua akaunti ya ADMIN WA
+   KWANZA (jina, email, password ya angalau herufi 6). Inafanya kazi mara moja tu.
+   Data yako iliyoko kwenye simu hiyo itapakiwa yote kwenye cloud kiotomatiki.
+7. Ingia kama Admin > Admin: Mzigo na Usalama (PIN 4321) > Wafanyakazi: sajili kila muuzaji
+   (username, password ya angalau herufi 6). Muuzaji anaingia kwa username hiyo kwenye simu yake.
+8. Kuona hali ya usawazishaji: kitufe kidogo juu kulia ("Imesawazishwa"). Kikibonyezwa kinasawazisha papo hapo.
+
+JINSI INAVYOFANYA KAZI
+- Muuzaji akiuza, rekodi inapanda cloud ndani ya sekunde chache; Admin anaiona (papo hapo au ndani ya sekunde 30).
+- Bila mtandao: mfumo unaendelea kufanya kazi na unasawazisha mtandao ukirudi.
+  Kuingia bila mtandao kunafanya kazi kwa akaunti zilizowahi kuingia kwenye kifaa hicho.
+- Muuzaji hawezi kufuta rekodi (itarudi) wala kuona orodha ya wafanyakazi. Admin anaweza yote.
+- Admin analeta mfanyakazi mpya, anambadilishia password, au anamfuta (akaunti inazimwa).
+- Rekodi mbili zikibadilishwa kwa wakati mmoja, ya mwisho kuhifadhiwa ndiyo inashinda.
+
+ANGALIZO
+- Namba za risiti/kumbukumbu zinahesabiwa kila kifaa; vifaa viwili vinaweza kutoa namba ileile.
+- Picha za repair zinasafiri na rekodi (zimebanwa kuwa ndogo).
+- Ukirudisha Backup ya zamani kwenye kifaa, mabadiliko hayo yataenda cloud pia.
+- Programu hii imejaribiwa kwa seva ya majaribio inayoiga Supabase (kuingia, wafanyakazi, kusawazisha vifaa
+  viwili, kufuta, offline). Haikujaribiwa kwenye project yako halisi; hatua 1-6 zikikwama, tuma ujumbe
+  wa kosa unaoonekana.
+- Bila kuweka url na anonKey, mfumo unabaki kama zamani (data kwenye simu tu, glm/1234).
